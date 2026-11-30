@@ -17,14 +17,14 @@ Upload your resume → Extract your skills → Get ranked job matches with missi
 
 ## Features
 
-- 📄 **Resume Upload** — Upload PDF resumes and extract text automatically
-- 🧠 **AI Skill Extraction** — Detects technical skills from resume content
-- 🔍 **Semantic Matching** — Uses Sentence Transformers + cosine similarity to match resumes to jobs beyond keyword matching
-- 💼 **Real Job Listings** — Fetches live jobs from Adzuna API with Apply Now links
-- 📊 **Match Scoring** — Ranks jobs by compatibility percentage
-- ❌ **Missing Skill Analysis** — Shows exactly which skills you need for each role
-- 🔐 **Authentication** — JWT-based login/signup with protected routes
-- 📁 **Resume History** — Dashboard showing all past uploads and detected skills
+- **Resume Upload** — Upload PDF resumes and extract text automatically
+- **AI Skill Extraction** — Detects technical skills from resume content
+- **Semantic Matching** — Uses Sentence Transformers + cosine similarity to match resumes to jobs beyond keyword matching
+- **Real Job Listings** — Fetches live jobs from Adzuna API with Apply Now links
+- **Match Scoring** — Ranks jobs by compatibility percentage
+- **Missing Skill Analysis** — Shows exactly which skills you need for each role
+- **Authentication** — JWT-based login/signup with protected routes
+- **Resume History** — Dashboard showing all past uploads and detected skills
 
 ---
 
